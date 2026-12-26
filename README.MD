@@ -1,170 +1,46 @@
-# Dev Michael Henrique&nbsp;<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Mario_Hello_Big.gif" width="30px">
+<div align="center">
 
+<img src="./assets/header.svg" alt="Michael Silva — Electrician. Developer. Security enthusiast." width="100%"/>
 
-<!-- 
-    &nbsp; [![HitCount](http://hits.dwyl.com/TheDudeThatCode/TheDudeThatCode.svg)](http://hits.dwyl.com/TheDudeThatCode/TheDudeThatCode) 
--->
+[Instagram](https://www.instagram.com/quinteroeletrica/) · [WhatsApp](https://wa.me/5511927443453) · [LinkedIn](https://www.linkedin.com/in/dev-michael/) · [Portfolio](https://DevM1chael.github.io/pagina_pessoal/)
 
-<img align="right" alt="PC GIF" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/PC.gif" width="190" />
+</div>
 
-### <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="29px"> **Hello world!** &nbsp;<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Earth.gif" width="24px">
+---
 
-<p>
-  <em>
-    I'm starting to study programming languages, with the aim of becoming a <a href="https://www.srmist.edu.in/"> <b>full-stack</b> programmer</a>.  
-    A budding <b>Software Developer</b> <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Developer.gif" width="30px"> and a <b>Design    Enthusiast,</b>&nbsp;<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Designer.gif" width="36px">  who is <b>obsessed</b>
-    with the idea of <b>improving</b> himself and wants a <b>platform</b> to 
-    <b>grow</b> <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Rocket.gif" width="18px">and 
-    <b>excel.</b> <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Medal.gif" width="20px">
-  </em>  
-</p>
+I build and maintain electrical systems by day, and software the rest of the time.
 
-<br>
+I'm a SENAI-certified building electrician and founder of **Quintero Elétrica** in Indaiatuba, Brazil — residential and commercial installations and maintenance. In parallel, I study software development and offensive security, and I build tools for problems I actually have: personal finance, automation bots, and APIs.
 
-- <img alt="GIF" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/wave.gif" width="20px" /> I’m *currently* **sleeping** 😴 or *working* on my **computer** 👨‍💻
-- <img alt="GIF" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/gandalf_parrot.gif" width="20px" /> I’m *currently learning* how to **flex README** on my **profile** 💪.
-- <img alt="GIF" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/headbang.gif" width="20px" /> I’m *looking to collaborate* on **python 🐍, css, html and JS projects**.
-- <img alt="GIF" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/hmm.gif" width="20px" /> I’m *looking* for *help* with **all questions 🌐**
-- <img alt="GIF" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/happy.gif" width="20px" /> *Ask me* about **why do I think aliens 👽 exist.**
-- <img alt="GIF" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/coin.gif" width="20px" /> **Fun fact:** My *smartness* 💡 lies in my *determination* 💪
+### What I work with
 
+**Electrical** — Building installations, low-voltage maintenance, panels and breakers
+**Development** — Python, JavaScript, TypeScript, PHP, Java, HTML/CSS, React
+**Security** — Linux, PowerShell and shell scripting, cryptography fundamentals, pentesting fundamentals
 
-<br>
+### Certifications
 
-<a href="https://github.com/DevM1chael">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevM1chael&theme=dark&hide_langs_below=1" />
-</a>
+- [Python OOP & Automation](https://solyd.com.br/verificar/Dqkh15P9J1/) — Solyd Offensive Security, 2026
+- [Mastering Linux & Shell Script for Pentesters](https://solyd.com.br/verificar/dgpTB4G9Ff/) — Solyd Offensive Security, 2026
+- [Information Security & Pentest Fundamentals](https://solyd.com.br/verificar/nuFGVV6tC5/) — Solyd Offensive Security, 2026
+- [Introduction to Python & Algorithms](https://solyd.com.br/verificar/O8kFf8GTYb/) — Solyd Offensive Security, 2026
+- [Cryptography & Password Fundamentals](https://solyd.com.br/verificar/SN0xE9iOyy/) — Solyd Offensive Security, 2026
+- Building Electrician — SENAI São Paulo, 2026
+- Discover — Rocketseat, 2024
+- Logistics Technician — ETEC, 2022
 
-<a href="https://github.com/DevM1chael">
- <img align="center" src="https://github-readme-stats.vercel.app/api?username=DevM1chael&show_icons=true&theme=dark&line_height=27" alt="Michael Henrique's github stats"/>
-</a>
+### Selected projects
 
+- **[Finanças 2.0](https://github.com/DevM1chael/Finan-as-2.0)** — personal finance tracker
+- **[Countries API](https://github.com/DevM1chael/Projeto-de-desenvolvimento-3---API-de-Pa-ses)** — API consumption in Python
+- **[Phone-search bot](https://github.com/DevM1chael/Projeto-de-desenvolvimento-4---Bot-de-busca-de-telefones-em-site-de-an-ncios)** — scraping automation for classifieds
+- **[Bitcoin Bot](https://github.com/DevM1chael/Projeto-de-desenvolvimento-5---Bitcoin-Bot)** — market monitoring bot in Python
+- **[Linktree page](https://github.com/DevM1chael/P-gina-Linktree)** — responsive link page
 
-<a href="https://github.com/DevM1chael/pagina_pessoal">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=DevM1chael&repo=Pagina_Pessoal&theme=dark" />
-</a>
+---
 
-<a href="https://github.com/DevM1chael/Projeto-01">
- <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=DevM1chael&repo=Projeto-01&theme=dark" />
-</a>
+<div align="center">
 
-<br>
-<!--
-![Michael's github stats](https://github-readme-stats.vercel.app/api?username=DevM1chael&show_icons=true&hide_border=true)
--->
+<sub>Currently learning German · Open to opportunities in electrical work, development and security</sub>
 
-<br>
-
-<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Mario_Gameplay.gif" alt="Mario Game" width="980">
-
-<br>
-
-# Connect with me<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Handshake.gif" height="32px">
-
-
-
-|> [<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Linkedin.svg" alt="Linkedin Logo" width="32">](www.linkedin.com/in/dev-michael) <|> [<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Twitter.svg" alt="Twitter Logo" width="32">](https://twitter.com/M1chael_D3v) <|> [<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Instagram.svg" alt="instagram logo" width="32">](https://www.instagram.com/_michaelwazowski/) <|> [<img src="https://cdn.svgporn.com/logos/github-icon.svg" alt="Github logo" width="34">](https://github.com/DevM1chael) <|> [<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Gmail.svg" alt="Gmail logo" height="32">](mailto:michaelhenriquepedro@gmail.com) <|
-<p></p>
-
-
-
-
-<br>
-<br>
-
-
-
-
-
-
-<!--
-
-![Dino](https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/dino.gif)
-
-<a href="www.linkedin.com/in/dev-michael">
-    <img align="left" alt="Shubhamdeep Jha | Linkedin" width="24px" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Linkedin.svg" />
-  </a> &nbsp;&nbsp;
-  <a href="https://twitter.com/M1chael_D3v">
-    <img align="left" alt="Shubhamdeep Jha | Twitter" width="26px" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Twitter.svg" />
-  </a> &nbsp;&nbsp;
-  <a href="https://www.instagram.com/_michaelwazowski/">
-    <img align="left" alt="Shubhamdeep Jha | Instagram" width="24px" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Instagram.svg" />
-  </a> &nbsp;&nbsp;
-  <a href="mailto:michaelhenriquepedro@gmail.com">
-    <img align="left" alt="Shubhamdeep Jha | Gmail" width="26px" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Gmail.svg" />
-  </a>
-  
-  
-  
-| [<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Linkedin.svg" alt="Michael Henrique's | Linkedin" width="34">](www.linkedin.com/in/dev-michael) | [<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Instagram.svg" alt="instagram logo" width="24">](https:https://www.instagram.com/_michaelwazowski/) | [<img src="https://raw.githubusercontent.com/Delta456/Delta456/master/img/twitter.png" alt="twitter logo" width="34">](https://twitter.com/M1chael_D3v) |
-|---|---|---|---|---|---|---|---|
-
-
-
-
-
-## 𝗠𝘆 𝗧𝗲𝗰𝗸 𝗦𝘁𝗮𝗰𝗸
-
-<table>
-  <tbody>
-    <tr valign="top">
-      <td width="25%" align="center">
-        <span>𝗛𝗧𝗠𝗟𝟱</span><br><br><br>
-        <img height="64px" src="https://cdn.svgporn.com/logos/html-5.svg">
-      </td>
-      <td width="25%" align="center">
-        <span>𝗖𝗦𝗦𝟯</span><br><br><br>
-        <img height="64px" src="https://cdn.svgporn.com/logos/css-3.svg">
-      </td>
-      <td width="25%" align="center">
-        <span>𝗝𝗮𝘃𝗮𝗦𝗰𝗿𝗶𝗽𝘁</span><br><br><br>
-        <img height="64px" src="https://cdn.svgporn.com/logos/javascript.svg">
-      </td>
-      <td width="25%" align="center">
-        <span>𝗩𝘂𝗲</span><br><br><br>
-        <img height="64px" src="https://cdn.svgporn.com/logos/vue.svg">
-      </td>
-    </tr>
-    <tr valign="top">
-      <td width="25%" align="center">
-        <span>𝗪𝗲𝗯𝗽𝗮𝗰𝗸</span><br><br><br>
-        <img height="64px" src="https://cdn.svgporn.com/logos/webpack.svg">
-      </td>
-      <td width="25%" align="center">
-        <span>𝗘𝘀𝗹𝗶𝗻𝘁</span><br><br><br>
-        <img height="64px" src="https://cdn.svgporn.com/logos/eslint.svg">
-      </td>
-      <td width="25%" align="center">
-        <span>𝗚𝗶𝘁</span><br><br><br>
-        <img height="64px" src="https://cdn.svgporn.com/logos/git-icon.svg">
-      </td>
-      <td width="25%" align="center">
-        <span>𝗩𝗦 𝗖𝗼𝗱𝗲</span><br><br><br>
-        <img height="64px" src="https://cdn.svgporn.com/logos/visual-studio-code.svg">
-      </td>
-    </tr>
-    <tr valign="top">
-      <td width="25%" align="center">
-        <span>𝗟𝗲𝘀𝘀</span><br><br><br>
-        <img height="64px" src="https://cdn.svgporn.com/logos/less.svg">
-      </td>
-      <td width="25%" align="center">
-        <span>𝗦𝗮𝘀𝘀/𝗦𝗖𝗦𝗦</span><br><br><br>
-        <img height="64px" src="https://cdn.svgporn.com/logos/sass.svg">
-      </td>
-      <td width="25%" align="center">
-        <span>𝗧𝗮𝗶𝗹𝘄𝗶𝗻𝗱𝗖𝘀𝘀</span><br><br><br>
-        <img height="64px" src="https://cdn.svgporn.com/logos/tailwindcss-icon.svg">
-      </td>
-      <td width="25%" align="center">
-        <span>𝗡𝗲𝘁𝗹𝗶𝗳𝘆</span><br><br><br>
-        <img height="64px" src="https://cdn.svgporn.com/logos/netlify.svg">
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=TheDudeThatCode)
-
--->
+</div>
